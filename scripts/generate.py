@@ -755,12 +755,16 @@ def build_guide(d, cfg):
 def readme(d):
     login = d["login"]
 
+    hashes = d.get("hashes", {})
+
     def img(f, alt, size='width="100%"'):
-        # GitHub swaps the image to match the visitor's light / dark mode
+        # GitHub swaps the image to match the visitor's light / dark mode.
+        # ?v=<hash> changes whenever the picture changes, so browsers never show an old cached copy.
+        v = f'?v={hashes[f]}' if f in hashes else ""
         return (f'<picture>'
-                f'<source media="(prefers-color-scheme: dark)" srcset="assets/dark/{f}"/>'
-                f'<source media="(prefers-color-scheme: light)" srcset="assets/light/{f}"/>'
-                f'<img src="assets/light/{f}" {size} alt="{escape(alt)}"/>'
+                f'<source media="(prefers-color-scheme: dark)" srcset="assets/dark/{f}{v}"/>'
+                f'<source media="(prefers-color-scheme: light)" srcset="assets/light/{f}{v}"/>'
+                f'<img src="assets/light/{f}{v}" {size} alt="{escape(alt)}"/>'
                 f'</picture>')
 
     h36, w95 = 'height="36"', 'width="92%"'
@@ -983,6 +987,8 @@ def main():
     d["version"] = dt.date.today().isoformat()
     if os.path.exists(os.path.join(ROOT, "data", "avatar.png")):  # your own picture wins over the GitHub one
         d["avatar"] = pixel_avatar(None) or d.get("avatar")
+    import hashlib
+    hashes = {}
     for theme in THEMES:
         set_theme(theme)
         folder = os.path.join(ASSETS, theme)
@@ -991,11 +997,13 @@ def main():
         for name, content in out.items():
             with open(os.path.join(folder, name), "w", encoding="utf-8") as f:
                 f.write(content)
+            hashes[name] = hashlib.sha1((hashes.get(name, "") + content).encode()).hexdigest()[:8]
         for stale in set(os.listdir(folder)) - set(out):
             os.remove(os.path.join(folder, stale))
     for old in os.listdir(ASSETS):  # remove files from the single-theme version
         if old.endswith(".svg"):
             os.remove(os.path.join(ASSETS, old))
+    d["hashes"] = hashes
     with open(os.path.join(ROOT, "README.md"), "w", encoding="utf-8") as f:
         f.write(readme(d))
     print("built", len(out), "cards x", len(THEMES), "themes + README.md")
