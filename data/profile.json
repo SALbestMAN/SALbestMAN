@@ -1,0 +1,27 @@
+{
+  "roles": ["Computer Science Student", "Front-end & Back-end Developer", "Graphic Designer (Freelance)"],
+  "intro": "I'm a Computer Science student with a strong passion for both software development and graphic design. I enjoy solving problems through structured, efficient code, and bringing ideas to life through clean, creative visuals.",
+  "about": [
+    "Computer Science student at AU",
+    "Developer since 2019",
+    "Freelance graphic designer since 2023",
+    "Passionate about combining logic, creativity, and technology",
+    "Always learning and improving my technical and design skills"
+  ],
+  "experience": [
+    {"role": "Back-end Developer", "tools": ["Java", "Python", "C#", "SQL Server LocalDB"]},
+    {"role": "Front-end Developer", "tools": ["HTML", "CSS", "JavaScript"]},
+    {"role": "Graphic Designer (Freelance)", "tools": ["Adobe After Effects", "Adobe Illustrator", "Adobe Photoshop", "Blender", "Procreate"]}
+  ],
+  "skills": [
+    {"title": "Programming & Development", "items": ["Java", "Python", "C#", "HTML / CSS / JavaScript", "SQL Server LocalDB"]},
+    {"title": "Design & Creative Tools", "items": ["Adobe After Effects", "Adobe Illustrator", "Adobe Photoshop", "Blender", "Procreate"]}
+  ],
+  "interests": [
+    "Software Engineering & Problem Solving",
+    "Web Development (Front-end & Back-end)",
+    "Graphic Design & Motion Graphics",
+    "UI / UX and visual storytelling"
+  ],
+  "connect": "Feel free to reach out for collaboration!"
+}
