@@ -1,0 +1,57 @@
+{
+  "_how_to_edit": [
+    "This file controls the TV GUIDE card and the buttons under it.",
+    "The order below = the order on your profile (CH 01, CH 02, ...). Up to 8 shows.",
+    "repo        = the repository name on GitHub (stars + language are filled in automatically).",
+    "title       = optional: a different name to show instead of the repo name.",
+    "description = optional: your own short description. Leave \"\" to use the one from GitHub.",
+    "button      = optional: the text on the button under the guide. Leave \"\" to use the name.",
+    "link        = optional: where the button goes. Leave \"\" to open the repository.",
+    "Delete a block to hide a show. Copy a block to add one.",
+    "Make the shows list empty ([]) to go back to automatic: your 6 most recently updated repos."
+  ],
+  "shows": [
+    {
+      "repo": "I2CS_Ex2",
+      "title": "",
+      "description": "",
+      "button": "",
+      "link": ""
+    },
+    {
+      "repo": "I2SE_Project",
+      "title": "",
+      "description": "",
+      "button": "",
+      "link": ""
+    },
+    {
+      "repo": "BrainTumor-MRI-Detector",
+      "title": "",
+      "description": "",
+      "button": "",
+      "link": ""
+    },
+    {
+      "repo": "I2SE_Exe2",
+      "title": "",
+      "description": "",
+      "button": "",
+      "link": ""
+    },
+    {
+      "repo": "I2SE_Exe1",
+      "title": "",
+      "description": "",
+      "button": "",
+      "link": ""
+    },
+    {
+      "repo": "I2CS_Ex3",
+      "title": "",
+      "description": "",
+      "button": "",
+      "link": ""
+    }
+  ]
+}
