@@ -4,7 +4,7 @@
  "bio": "I’m a Computer Science student with a strong passion for both programming and graphic design.",
  "location": "마스아데, 골란 고원",
  "followers": 2,
- "public_repos": 8,
+ "public_repos": 7,
  "total_stars": 1,
  "working_on": "SALBESTMANN",
  "languages": [
@@ -43,12 +43,6 @@
    "language": null
   },
   {
-   "name": "BrainTumor-MRI-Detector",
-   "description": "",
-   "stars": 0,
-   "language": null
-  },
-  {
    "name": "I2SE_Exe2",
    "description": " A platform designed for live lectures, allowing students to register their attendance by scanning a dynamic QR code displayed on the screen. Lecturers can manage attendance in real time, create polls, receive anonymous questions, annotate presentation slides, and use AI tools to generate lecture summaries and assist with homework.",
    "stars": 0,
@@ -74,13 +68,13 @@
   }
  ],
  "stats": {
-  "contrib": 683,
-  "commits": 663,
+  "contrib": 684,
+  "commits": 664,
   "prs": 0,
   "followers": 2
  },
- "year_total": 683,
- "last26_total": 469,
+ "year_total": 684,
+ "last26_total": 470,
  "streak_current": 1,
  "streak_longest": 7,
  "weeks": [
@@ -311,7 +305,7 @@
   ],
   [
    0,
-   46,
+   47,
    0,
    0,
    0,
