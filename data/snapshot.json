@@ -1,64 +1,366 @@
 {
-  "login": "SALbestMAN",
-  "name": "Salman Batheesh",
-  "bio": "I'm a Computer Science student with a strong passion for both programming and graphic design.",
-  "location": "마스아데, 골란 고원",
-  "followers": 2,
-  "public_repos": 7,
-  "total_stars": 2,
-  "working_on": "I2SE_Project",
-  "languages": [
-    {"name": "HTML", "pct": 31},
-    {"name": "JavaScript", "pct": 27},
-    {"name": "Java", "pct": 22},
-    {"name": "CSS", "pct": 7},
-    {"name": "PLpgSQL", "pct": 6}
+ "login": "SALbestMAN",
+ "name": "Salman Batheesh",
+ "bio": "I’m a Computer Science student with a strong passion for both programming and graphic design.",
+ "location": "마스아데, 골란 고원",
+ "followers": 2,
+ "public_repos": 8,
+ "total_stars": 1,
+ "working_on": "SALBESTMANN",
+ "languages": [
+  {
+   "name": "HTML",
+   "pct": 31
+  },
+  {
+   "name": "JavaScript",
+   "pct": 27
+  },
+  {
+   "name": "Java",
+   "pct": 21
+  },
+  {
+   "name": "CSS",
+   "pct": 7
+  },
+  {
+   "name": "Python",
+   "pct": 6
+  }
+ ],
+ "repos": [
+  {
+   "name": "SALBESTMANN",
+   "description": "",
+   "stars": 0,
+   "language": "Python"
+  },
+  {
+   "name": "I2SE_Project",
+   "description": "",
+   "stars": 0,
+   "language": null
+  },
+  {
+   "name": "BrainTumor-MRI-Detector",
+   "description": "",
+   "stars": 0,
+   "language": null
+  },
+  {
+   "name": "I2SE_Exe2",
+   "description": " A platform designed for live lectures, allowing students to register their attendance by scanning a dynamic QR code displayed on the screen. Lecturers can manage attendance in real time, create polls, receive anonymous questions, annotate presentation slides, and use AI tools to generate lecture summaries and assist with homework.",
+   "stars": 0,
+   "language": "HTML"
+  },
+  {
+   "name": "I2SE_Exe1",
+   "description": "",
+   "stars": 0,
+   "language": "Python"
+  },
+  {
+   "name": "I2CS_Ex3",
+   "description": "",
+   "stars": 0,
+   "language": "Java"
+  }
+ ],
+ "stats": {
+  "contrib": 653,
+  "commits": 638,
+  "prs": 0,
+  "followers": 2
+ },
+ "year_total": 653,
+ "last26_total": 439,
+ "streak_current": 1,
+ "streak_longest": 7,
+ "weeks": [
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
-  "repos": [
-    {"name": "I2CS_Ex2", "language": "Java", "stars": 1, "description": "This is part the third assignment in the introduction to computer Science course at Ariel University and is referred to as Ex2."},
-    {"name": "I2SE_Project", "language": null, "stars": 0, "description": ""},
-    {"name": "BrainTumor-MRI-Detector", "language": null, "stars": 0, "description": ""},
-    {"name": "I2SE_Exe2", "language": "HTML", "stars": 0, "description": "A platform designed for live lectures, allowing students to interact with the lecturer in real time."},
-    {"name": "I2SE_Exe1", "language": "Python", "stars": 0, "description": ""},
-    {"name": "I2CS_Ex3", "language": "Java", "stars": 0, "description": ""}
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
-  "stats": {"contrib": 638, "commits": 623, "prs": 0, "followers": 2},
-  "year_total": 638,
-  "last26_total": 423,
-  "streak_current": 0,
-  "streak_longest": 7,
-  "weeks": [
-    [0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],
-    [0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],
-    [0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],
-    [0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,9,0,0],
-    [0,0,0,0,9,0,60],[18,18,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],
-    [0,0,0,40,40,40,18],[60,18,18,0,0,0,0]
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
-  "avatar": [
-    "444444444444444444444444",
-    "444444444444444444444444",
-    "444444444444444444444444",
-    "444444444444444444444444",
-    "444444444334443444444444",
-    "444444443344444344444444",
-    "444444433444444334444444",
-    "444444433444444333444444",
-    "444444333444444333444444",
-    "444444222233332223344444",
-    "444444233333333322344444",
-    "444443332233333332444444",
-    "444443330133331333344444",
-    "444443233333332332344444",
-    "444443234433334332344444",
-    "444444331111111223444444",
-    "444444423012111334444444",
-    "444444433211013344444444",
-    "444444443333333444444444",
-    "444444443333333444444444",
-    "444444444433334444444444",
-    "444444444444444444444444",
-    "444444444444444444444444",
-    "444444444444444444444444"
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   7,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   16,
+   0
+  ],
+  [
+   106,
+   1,
+   5,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   72,
+   51,
+   65
+  ],
+  [
+   20,
+   78,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   16,
+   0,
+   0,
+   0,
+   0,
+   0
   ]
+ ],
+ "avatar": [
+  "555555555555555555555555555555555555555555555555",
+  "555555555555555555555555555555555555555555555555",
+  "555555555555555555555555555555555555555555555555",
+  "55555555555555555555oooooooooo555555555555555555",
+  "555555555555555555ooHHHhhhhhHHoo5555555555555555",
+  "5555555555555555ooHHHhhhhhhhhHHHoo55555555555555",
+  "555555555555555oHHHHhhhhhhhhhhhHHHo5555555555555",
+  "55555555555555oHHHHhhhhhhhhhhhhHHHHo555555555555",
+  "5555555555555oGHHHHhhhhhhhhhhhhhHHHGo55555555555",
+  "555555555555oGHHHhhhhhhhhhhhhhhhHHHHGo5555555555",
+  "55555555555oGHHHHhhhhhhhhhhhhhhhhhHHGo5555555555",
+  "55555555555oHHHHHhhhhhhhhhhhhhhhhHHHHGo555555555",
+  "5555555555oGHHHHHHhhhhhhhhhhhhhhHHHHHGo555555555",
+  "555555555oGGHHHHHHHhhhhhhhhhhhhHHHHHHGGo55555555",
+  "555555555oGGHHHHHHHhhhhhhhhhhhHHHHHHHGGGo5555555",
+  "55555555oGGGGHHHHHHHHHHHHHHHHHHHHHHHHGGGo5555555",
+  "55555555oGGGGGGMMMMMMMMMMMMMMMMGHHHHGGGGo5555555",
+  "55555555oeGMMMMemmmmmsssssseeeeMMMMGGGGGo5555555",
+  "55555555oMMMeSmmmmmmmssssssssmmmmmmMMeGGo5555555",
+  "55555555omMeemSSSSSeeSsssssSSmSSSSmmeMMeo5555555",
+  "55555555omeeeSSSSSSSeSSssssSeeeSSSSmeeMMo5555555",
+  "555555555oeeeSSSkkeeSeSsssSeeeeSSSSSeeMmo5555555",
+  "5555555ooeeeSSkwwmkmeeSsssSeeeekkSSSeeemo5555555",
+  "555555oeseeeSSwwmmmwkeSsssSeemmmwkSSeeeo55555555",
+  "555555oeeeeeSmhmkkkmweessseewmmmmwkSeeo5o5555555",
+  "555555oSeeeeSshmkkkmheSssseewmkkkmhSeeeoSo555555",
+  "555555oSeeeeSsssskMmheSssseehmkkkmhSeeeSeo555555",
+  "555555oSeeeSSssssssssSssssSShmmksssSeeeeeo555555",
+  "5555555oSeeSSssssssssssssssssssssssSeeeeSo555555",
+  "5555555oSeeSsssssssssssssSsssssssssSeeeeo5555555",
+  "5555555oSeeSssssssssssSssSsssssssssSeeeSo5555555",
+  "55555555ooemsssssssssessseSssssssssSeeeSo5555555",
+  "5555555555oemmmmmmmmmmeeeeSssssssssSeeSo55555555",
+  "5555555555oeSmmmmmmmmmmmmmmmmmmsssmmeooo55555555",
+  "5555555555oeeSSekkkmmmmmmmmmmmmmmmmeo55555555555",
+  "55555555555oeeSSekkMMMMeMmmkkkkkmSeeo55555555555",
+  "55555555555oeeSSsskkkkkkkkkkkkeeSSeo555555555555",
+  "555555555555oeeSsSekkkkkkkkkkesSSeeo555555555555",
+  "555555555555oeeeSsSemmmmmmkkeSsSeeo5555555555555",
+  "5555555555555oeeSsSeeetttmeeesSeeeo5555555555555",
+  "55555555555555oeeSSSSeeeeeeeSSeeoo55555555555555",
+  "555555555555555oeeeSSSSeeeSSeeeo5555555555555555",
+  "5555555555555555ooeeeeeeeeeeeeo55555555555555555",
+  "555555555555555555oeeeeeeeeeoo555555555555555555",
+  "5555555555555555555ooooeeooo55555555555555555555",
+  "55555555555555555555555oo55555555555555555555555",
+  "555555555555555555555555555555555555555555555555",
+  "555555555555555555555555555555555555555555555555"
+ ]
 }
