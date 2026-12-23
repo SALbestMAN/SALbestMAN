@@ -50,7 +50,7 @@
 </p>
 
 <div align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/ratings.svg?v=257d7b50"/><source media="(prefers-color-scheme: light)" srcset="assets/light/ratings.svg?v=257d7b50"/><img src="assets/light/ratings.svg?v=257d7b50" width="100%" alt="Ratings: contribution activity"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/ratings.svg?v=22480966"/><source media="(prefers-color-scheme: light)" srcset="assets/light/ratings.svg?v=22480966"/><img src="assets/light/ratings.svg?v=22480966" width="100%" alt="Ratings: contribution activity"/></picture>
 </div>
 
 <div align="center">
