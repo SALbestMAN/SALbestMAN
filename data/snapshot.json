@@ -6,35 +6,35 @@
  "followers": 2,
  "public_repos": 7,
  "total_stars": 1,
- "working_on": "SALBESTMANN",
+ "working_on": "I2SE_Exe4",
  "languages": [
   {
-   "name": "HTML",
-   "pct": 31
-  },
-  {
    "name": "JavaScript",
-   "pct": 27
-  },
-  {
-   "name": "Java",
-   "pct": 21
-  },
-  {
-   "name": "CSS",
-   "pct": 7
+   "pct": 73
   },
   {
    "name": "Python",
+   "pct": 9
+  },
+  {
+   "name": "HTML",
+   "pct": 9
+  },
+  {
+   "name": "Java",
    "pct": 6
+  },
+  {
+   "name": "CSS",
+   "pct": 2
   }
  ],
  "repos": [
   {
-   "name": "SALBESTMANN",
+   "name": "I2SE_Exe4",
    "description": "",
    "stars": 0,
-   "language": "Python"
+   "language": "JavaScript"
   },
   {
    "name": "I2SE_Project",
@@ -68,14 +68,14 @@
   }
  ],
  "stats": {
-  "contrib": 671,
-  "commits": 580,
+  "contrib": 662,
+  "commits": 649,
   "prs": 0,
   "followers": 2
  },
- "year_total": 671,
- "last26_total": 546,
- "streak_current": 1,
+ "year_total": 662,
+ "last26_total": 537,
+ "streak_current": 0,
  "streak_longest": 7,
  "weeks": [
   [
@@ -278,7 +278,7 @@
   ],
   [
    0,
-   43,
+   34,
    0,
    0,
    0,
