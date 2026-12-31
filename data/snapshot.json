@@ -4,21 +4,21 @@
  "bio": "I’m a Computer Science student with a strong passion for both programming and graphic design.",
  "location": "마스아데, 골란 고원",
  "followers": 2,
- "public_repos": 7,
+ "public_repos": 8,
  "total_stars": 1,
- "working_on": "I2SE_Exe4",
+ "working_on": "I2SE_Exe3",
  "languages": [
   {
    "name": "JavaScript",
-   "pct": 73
+   "pct": 72
   },
   {
    "name": "Python",
-   "pct": 9
+   "pct": 10
   },
   {
    "name": "HTML",
-   "pct": 9
+   "pct": 8
   },
   {
    "name": "Java",
@@ -30,6 +30,12 @@
   }
  ],
  "repos": [
+  {
+   "name": "I2SE_Exe3",
+   "description": "",
+   "stars": 0,
+   "language": "Python"
+  },
   {
    "name": "I2SE_Exe4",
    "description": "",
@@ -68,14 +74,14 @@
   }
  ],
  "stats": {
-  "contrib": 662,
-  "commits": 649,
+  "contrib": 769,
+  "commits": 757,
   "prs": 0,
   "followers": 2
  },
- "year_total": 662,
- "last26_total": 537,
- "streak_current": 0,
+ "year_total": 769,
+ "last26_total": 644,
+ "streak_current": 1,
  "streak_longest": 7,
  "weeks": [
   [
@@ -307,7 +313,7 @@
    0,
    6,
    0,
-   0,
+   107,
    0,
    0,
    0
