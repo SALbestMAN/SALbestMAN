@@ -10,7 +10,7 @@
  "languages": [
   {
    "name": "JavaScript",
-   "pct": 72
+   "pct": 73
   },
   {
    "name": "Python",
@@ -22,7 +22,7 @@
   },
   {
    "name": "Java",
-   "pct": 6
+   "pct": 5
   },
   {
    "name": "CSS",
@@ -34,7 +34,7 @@
    "name": "I2SE_Exe3",
    "description": "",
    "stars": 0,
-   "language": "Python"
+   "language": "JavaScript"
   },
   {
    "name": "I2SE_Exe4",
@@ -74,14 +74,14 @@
   }
  ],
  "stats": {
-  "contrib": 769,
-  "commits": 757,
+  "contrib": 786,
+  "commits": 774,
   "prs": 0,
   "followers": 2
  },
- "year_total": 769,
- "last26_total": 644,
- "streak_current": 1,
+ "year_total": 786,
+ "last26_total": 661,
+ "streak_current": 2,
  "streak_longest": 7,
  "weeks": [
   [
@@ -313,8 +313,8 @@
    0,
    6,
    0,
-   107,
-   0,
+   108,
+   16,
    0,
    0
   ]
